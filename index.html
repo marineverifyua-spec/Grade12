@@ -6,40 +6,58 @@
 <title>Grade 12</title>
 <style>
 body {
+  margin: 0;
   background: white;
   font-family: Arial, sans-serif;
-  margin: 10px;
-  text-align: center;
 }
-.notice {
-  color: #3C763D;
-  font-size: 16px;
-  line-height: 1.6;
+.document {
+  position: relative;
+  max-width: 1000px;
+  margin: auto;
 }
-img {
+.document img {
   display: block;
   width: 100%;
-  max-width: 1000px;
   height: auto;
-  margin: auto;
+}
+.notice {
+  position: absolute;
+  top: 2%;
+  left: 4%;
+  right: 4%;
+  background: rgba(255,255,255,0.96);
+  border: 1px solid #cccccc;
+  padding: 10px;
+  text-align: center;
+  color: #00C853;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.label {
+  color: #333333;
+  font-size: 12px;
 }
 </style>
 </head>
 <body>
 
-<h3>Personal document preview</h3>
+<div class="document">
+
+<img src="./IMG_5886.png" alt="Grade 12 document">
 
 <div class="notice">
-<p>Statement reproduced from the document — Not independently verified</p>
+
+<div class="label">
+</div>
 
 <p>The translator's signature on this document has been legalized by the judiciary of the Islamic Republic of Iran.</p>
 
 <p dir="rtl" lang="fa">
 امضای مترجم در این سند به تصدیق قوه قضاییه جمهوری اسلامی ایران رسیده است.
 </p>
-</div>
 
-<img src="./IMG_5886.png" alt="Grade 12 document preview">
+</div>
+</div>
 
 </body>
 </html>
